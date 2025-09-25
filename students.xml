@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<students>
+  <student id="1">
+    <name>Alice</name>
+    <age>20</age>
+    <final_score>85</final_score>
+  </student>
+  <student id="3">
+    <name>Charlie</name>
+    <age>19</age>
+    <final_score>72</final_score>
+  </student>
+  <student id="4">
+    <name>Diana</name>
+    <age>21</age>
+    <final_score>91</final_score>
+  </student>
+  <student id="5">
+    <name>Ethan</name>
+    <age>23</age>
+    <final_score>67</final_score>
+  </student>
+  <student id="6">
+    <name>Fiona</name>
+    <age>20</age>
+    <final_score>74</final_score>
+  </student>
+  <student id="8">
+    <name>Hannah</name>
+    <age>19</age>
+    <final_score>88</final_score>
+  </student>
+  <student id="10">
+    <name>Jade</name>
+    <age>20</age>
+    <final_score>95</final_score>
+  </student>
+  <average>81.71</average>
+</students>
